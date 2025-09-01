@@ -45,7 +45,7 @@ def main():
         # Goals
         goals = st.multiselect(
             "Fitness Goals",
-            ["Weight Loss", "Muscle Building", "Strength", "Endurance", "Flexibility", "General Fitness"],
+            ["Weight Loss", "Muscle Building", "Strength", "Endurance", "Flexibility", "General Fitness","Weight Gain"],
             default=["General Fitness"]
         )
         
